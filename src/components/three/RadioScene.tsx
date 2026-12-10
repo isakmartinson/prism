@@ -516,9 +516,7 @@ export default function RadioScene({
           requestedStation={requestedStation}
         />
       </Canvas>
-      {isDevelopment ? (
-        <Leva hidden />
-      ) : null}
+      {isDevelopment ? <Leva hidden /> : null}
     </>
   );
 }
